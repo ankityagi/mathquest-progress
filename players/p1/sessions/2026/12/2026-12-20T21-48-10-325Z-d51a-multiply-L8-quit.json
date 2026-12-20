@@ -1,0 +1,78 @@
+{
+ "v": 1,
+ "id": "2026-12-20T21-48-10-325Z-d51a",
+ "player": "p1",
+ "topic": "multiply",
+ "level": 8,
+ "levelTitle": "Leftovers",
+ "startedAt": "2026-12-20T21:31:48.878Z",
+ "endedAt": "2026-12-20T21:48:10.325Z",
+ "completed": false,
+ "correct": 4,
+ "total": 10,
+ "stars": 0,
+ "hints": 0,
+ "seconds": 960,
+ "questions": [
+  {
+   "n": 1,
+   "type": "# cards are shared equally among # players. How many cards are left over?",
+   "prompt": "105 cards are shared equally among 6 players. How many cards are left over?",
+   "answer": "3 cards",
+   "given": "3",
+   "correct": true,
+   "hint": false,
+   "seconds": 81.9
+  },
+  {
+   "n": 2,
+   "type": "A bakery makes # muffins. A box holds #. How many boxes can be completely filled?",
+   "prompt": "A bakery makes 566 muffins. A box holds 7. How many boxes can be completely filled?",
+   "answer": "80 boxes",
+   "given": "80",
+   "correct": true,
+   "hint": false,
+   "seconds": 118.5
+  },
+  {
+   "n": 3,
+   "type": "# students go on a trip. Each bus holds #. How many buses are needed so everyone goes?",
+   "prompt": "186 students go on a trip. Each bus holds 48. How many buses are needed so everyone goes?",
+   "answer": "4 buses",
+   "given": "4",
+   "correct": true,
+   "hint": false,
+   "seconds": 343.1
+  },
+  {
+   "n": 4,
+   "type": "A rope is # ft long. Viraj cuts it into # ft pieces. What should he do with the remainder?",
+   "prompt": "A rope is 138 ft long. Viraj cuts it into 9 ft pieces. What should he do with the remainder?",
+   "answer": "15 pieces, 3 ft left over",
+   "given": "3 pieces",
+   "correct": false,
+   "hint": false,
+   "seconds": 151.6
+  },
+  {
+   "n": 5,
+   "type": "A bakery makes # muffins. A box holds #. How many boxes can be completely filled?",
+   "prompt": "A bakery makes 302 muffins. A box holds 9. How many boxes can be completely filled?",
+   "answer": "33 boxes",
+   "given": "33",
+   "correct": true,
+   "hint": false,
+   "seconds": 191.7
+  },
+  {
+   "n": 6,
+   "type": "# students go on a trip. Each bus holds #. How many buses are needed so everyone goes?",
+   "prompt": "247 students go on a trip. Each bus holds 48. How many buses are needed so everyone goes?",
+   "answer": "6 buses",
+   "given": "5",
+   "correct": false,
+   "hint": false,
+   "seconds": 72.9
+  }
+ ]
+}
