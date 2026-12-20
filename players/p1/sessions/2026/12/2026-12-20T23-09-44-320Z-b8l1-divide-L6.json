@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-20T23-09-44-320Z-b8l1",
+ "player": "p1",
+ "topic": "divide",
+ "level": 6,
+ "levelTitle": "Check It",
+ "startedAt": "2026-12-20T23:05:09.042Z",
+ "endedAt": "2026-12-20T23:09:44.320Z",
+ "completed": true,
+ "correct": 8,
+ "total": 10,
+ "stars": 1,
+ "hints": 0,
+ "seconds": 261,
+ "questions": [
+  {
+   "n": 1,
+   "type": "? ÷ # = # R # What number was divided?",
+   "prompt": "? ÷ 5 = 232 R 2 What number was divided?",
+   "answer": "1,162",
+   "given": "232",
+   "correct": false,
+   "hint": false,
+   "seconds": 11.8
+  },
+  {
+   "n": 2,
+   "type": "Viraj works out # ÷ # = # R #. Which shows he is right?",
+   "prompt": "Viraj works out 1,739 ÷ 9 = 193 R 2. Which shows he is right?",
+   "answer": "193 × 9 + 2 = 1,739",
+   "given": "193 × 9 + 2 = 1,739",
+   "correct": true,
+   "hint": false,
+   "seconds": 46.1
+  },
+  {
+   "n": 3,
+   "type": "Dev says # ÷ # = #. Is he right?",
+   "prompt": "Dev says 4,130 ÷ 7 = 590. Is he right?",
+   "answer": "Yes",
+   "given": "Yes",
+   "correct": true,
+   "hint": false,
+   "seconds": 16.6
+  },
+  {
+   "n": 4,
+   "type": "Dev says # ÷ # = #. Is he right?",
+   "prompt": "Dev says 4,380 ÷ 5 = 877. Is he right?",
+   "answer": "No",
+   "given": "No",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.4
+  },
+  {
+   "n": 5,
+   "type": "? ÷ # = # R # What number was divided?",
+   "prompt": "? ÷ 5 = 178 R 1 What number was divided?",
+   "answer": "891",
+   "given": "890",
+   "correct": false,
+   "hint": false,
+   "seconds": 41.6
+  },
+  {
+   "n": 6,
+   "type": "Viraj works out # ÷ # = # R #. Which shows he is right?",
+   "prompt": "Viraj works out 3,336 ÷ 7 = 476 R 4. Which shows he is right?",
+   "answer": "476 × 7 + 4 = 3,336",
+   "given": "476 × 7 + 4 = 3,336",
+   "correct": true,
+   "hint": false,
+   "seconds": 28.1
+  },
+  {
+   "n": 7,
+   "type": "Dev says # ÷ # = #. Is he right?",
+   "prompt": "Dev says 2,097 ÷ 3 = 699. Is he right?",
+   "answer": "Yes",
+   "given": "Yes",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.1
+  },
+  {
+   "n": 8,
+   "type": "Viraj works out # ÷ # = # R #. Which shows he is right?",
+   "prompt": "Viraj works out 755 ÷ 3 = 251 R 2. Which shows he is right?",
+   "answer": "251 × 3 + 2 = 755",
+   "given": "251 × 3 + 2 = 755",
+   "correct": true,
+   "hint": false,
+   "seconds": 23
+  },
+  {
+   "n": 9,
+   "type": "? ÷ # = # R # What number was divided?",
+   "prompt": "? ÷ 9 = 47 R 7 What number was divided?",
+   "answer": "430",
+   "given": "430",
+   "correct": true,
+   "hint": false,
+   "seconds": 49.7
+  },
+  {
+   "n": 10,
+   "type": "? ÷ # = # R # What number was divided?",
+   "prompt": "? ÷ 7 = 70 R 2 What number was divided?",
+   "answer": "492",
+   "given": "492",
+   "correct": true,
+   "hint": false,
+   "seconds": 15.4
+  }
+ ]
+}
