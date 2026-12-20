@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-20T21-55-03-338Z-nxhh",
+ "player": "p1",
+ "topic": "multiply",
+ "level": 8,
+ "levelTitle": "Leftovers",
+ "startedAt": "2026-12-20T21:48:12.396Z",
+ "endedAt": "2026-12-20T21:55:03.338Z",
+ "completed": true,
+ "correct": 9,
+ "total": 10,
+ "stars": 2,
+ "hints": 0,
+ "seconds": 399,
+ "questions": [
+  {
+   "n": 1,
+   "type": "A bakery makes # muffins. A box holds #. How many boxes can be completely filled?",
+   "prompt": "A bakery makes 766 muffins. A box holds 7. How many boxes can be completely filled?",
+   "answer": "109 boxes",
+   "given": "109",
+   "correct": true,
+   "hint": false,
+   "seconds": 32.1
+  },
+  {
+   "n": 2,
+   "type": "A rope is # ft long. Viraj cuts it into # ft pieces. What should he do with the remainder?",
+   "prompt": "A rope is 145 ft long. Viraj cuts it into 8 ft pieces. What should he do with the remainder?",
+   "answer": "18 pieces, 1 ft left over",
+   "given": "18 pieces, 1 ft left over",
+   "correct": true,
+   "hint": false,
+   "seconds": 85.7
+  },
+  {
+   "n": 3,
+   "type": "# cards are shared equally among # players. How many cards are left over?",
+   "prompt": "324 cards are shared equally among 8 players. How many cards are left over?",
+   "answer": "4 cards",
+   "given": "4",
+   "correct": true,
+   "hint": false,
+   "seconds": 27.5
+  },
+  {
+   "n": 4,
+   "type": "# students go on a trip. Each bus holds #. How many buses are needed so everyone goes?",
+   "prompt": "297 students go on a trip. Each bus holds 36. How many buses are needed so everyone goes?",
+   "answer": "9 buses",
+   "given": "9",
+   "correct": true,
+   "hint": false,
+   "seconds": 28.3
+  },
+  {
+   "n": 5,
+   "type": "A rope is # ft long. Viraj cuts it into # ft pieces. What should he do with the remainder?",
+   "prompt": "A rope is 317 ft long. Viraj cuts it into 8 ft pieces. What should he do with the remainder?",
+   "answer": "39 pieces, 5 ft left over",
+   "given": "39 pieces, 5 ft left over",
+   "correct": true,
+   "hint": false,
+   "seconds": 61.3
+  },
+  {
+   "n": 6,
+   "type": "# cards are shared equally among # players. How many cards are left over?",
+   "prompt": "181 cards are shared equally among 8 players. How many cards are left over?",
+   "answer": "5 cards",
+   "given": "5",
+   "correct": true,
+   "hint": false,
+   "seconds": 40.4
+  },
+  {
+   "n": 7,
+   "type": "# students go on a trip. Each bus holds #. How many buses are needed so everyone goes?",
+   "prompt": "176 students go on a trip. Each bus holds 36. How many buses are needed so everyone goes?",
+   "answer": "5 buses",
+   "given": "5",
+   "correct": true,
+   "hint": false,
+   "seconds": 27.7
+  },
+  {
+   "n": 8,
+   "type": "A bakery makes # muffins. A box holds #. How many boxes can be completely filled?",
+   "prompt": "A bakery makes 789 muffins. A box holds 9. How many boxes can be completely filled?",
+   "answer": "87 boxes",
+   "given": "87",
+   "correct": true,
+   "hint": false,
+   "seconds": 28.1
+  },
+  {
+   "n": 9,
+   "type": "A bakery makes # muffins. A box holds #. How many boxes can be completely filled?",
+   "prompt": "A bakery makes 430 muffins. A box holds 6. How many boxes can be completely filled?",
+   "answer": "71 boxes",
+   "given": "87",
+   "correct": false,
+   "hint": false,
+   "seconds": 31.4
+  },
+  {
+   "n": 10,
+   "type": "# cards are shared equally among # players. How many cards are left over?",
+   "prompt": "387 cards are shared equally among 8 players. How many cards are left over?",
+   "answer": "3 cards",
+   "given": "3",
+   "correct": true,
+   "hint": false,
+   "seconds": 36.7
+  }
+ ]
+}
