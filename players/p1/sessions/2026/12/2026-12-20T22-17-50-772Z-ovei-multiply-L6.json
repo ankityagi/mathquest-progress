@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-20T22-17-50-772Z-ovei",
+ "player": "p1",
+ "topic": "multiply",
+ "level": 6,
+ "levelTitle": "Tricky Zeros",
+ "startedAt": "2026-12-20T22:13:38.938Z",
+ "endedAt": "2026-12-20T22:17:50.772Z",
+ "completed": true,
+ "correct": 9,
+ "total": 10,
+ "stars": 2,
+ "hints": 0,
+ "seconds": 244,
+ "questions": [
+  {
+   "n": 1,
+   "type": "# × # = ?",
+   "prompt": "201 × 3 = ?",
+   "answer": "603",
+   "given": "603",
+   "correct": true,
+   "hint": false,
+   "seconds": 19.8
+  },
+  {
+   "n": 2,
+   "type": "# × # = ?",
+   "prompt": "50 × 80 = ?",
+   "answer": "4,000",
+   "given": "400",
+   "correct": false,
+   "hint": false,
+   "seconds": 8.5
+  },
+  {
+   "n": 3,
+   "type": "A truck carries # apples. How many apples do # trucks carry?",
+   "prompt": "A truck carries 6,090 apples. How many apples do 5 trucks carry?",
+   "answer": "30,450 apples",
+   "given": "30450",
+   "correct": true,
+   "hint": false,
+   "seconds": 55.4
+  },
+  {
+   "n": 4,
+   "type": "# × # = ?",
+   "prompt": "5,005 × 9 = ?",
+   "answer": "45,045",
+   "given": "45045",
+   "correct": true,
+   "hint": false,
+   "seconds": 31.2
+  },
+  {
+   "n": 5,
+   "type": "# × # = ?",
+   "prompt": "500 × 40 = ?",
+   "answer": "20,000",
+   "given": "20000",
+   "correct": true,
+   "hint": false,
+   "seconds": 23.3
+  },
+  {
+   "n": 6,
+   "type": "# × # = ?",
+   "prompt": "402 × 5 = ?",
+   "answer": "2,010",
+   "given": "2010",
+   "correct": true,
+   "hint": false,
+   "seconds": 20.5
+  },
+  {
+   "n": 7,
+   "type": "# × # = ?",
+   "prompt": "8,004 × 5 = ?",
+   "answer": "40,020",
+   "given": "40020",
+   "correct": true,
+   "hint": false,
+   "seconds": 28.6
+  },
+  {
+   "n": 8,
+   "type": "A truck carries # apples. How many apples do # trucks carry?",
+   "prompt": "A truck carries 7,030 apples. How many apples do 6 trucks carry?",
+   "answer": "42,180 apples",
+   "given": "42180",
+   "correct": true,
+   "hint": false,
+   "seconds": 28.5
+  },
+  {
+   "n": 9,
+   "type": "# × # = ?",
+   "prompt": "50 × 40 = ?",
+   "answer": "2,000",
+   "given": "2000",
+   "correct": true,
+   "hint": false,
+   "seconds": 5.4
+  },
+  {
+   "n": 10,
+   "type": "# × # = ?",
+   "prompt": "906 × 4 = ?",
+   "answer": "3,624",
+   "given": "3624",
+   "correct": true,
+   "hint": false,
+   "seconds": 22.4
+  }
+ ]
+}
