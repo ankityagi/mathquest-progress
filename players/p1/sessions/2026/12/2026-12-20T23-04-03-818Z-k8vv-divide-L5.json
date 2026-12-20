@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-20T23-04-03-818Z-k8vv",
+ "player": "p1",
+ "topic": "divide",
+ "level": 5,
+ "levelTitle": "Estimate It",
+ "startedAt": "2026-12-20T22:56:35.464Z",
+ "endedAt": "2026-12-20T23:04:03.818Z",
+ "completed": true,
+ "correct": 10,
+ "total": 10,
+ "stars": 2,
+ "hints": 1,
+ "seconds": 438,
+ "questions": [
+  {
+   "n": 1,
+   "type": "# crayons go into # boxes equally. About how many go in each box?",
+   "prompt": "635 crayons go into 7 boxes equally. About how many go in each box?",
+   "answer": "about 90",
+   "given": "about 90",
+   "correct": true,
+   "hint": false,
+   "seconds": 25.2
+  },
+  {
+   "n": 2,
+   "type": "Is # ÷ # more or less than #?",
+   "prompt": "Is 1,764 ÷ 4 more or less than 400?",
+   "answer": "More than 400",
+   "given": "More than 400",
+   "correct": true,
+   "hint": true,
+   "seconds": 83.5
+  },
+  {
+   "n": 3,
+   "type": "Which is the best estimate for # ÷ #?",
+   "prompt": "Which is the best estimate for 2,790 ÷ 4?",
+   "answer": "700",
+   "given": "700",
+   "correct": true,
+   "hint": false,
+   "seconds": 46.4
+  },
+  {
+   "n": 4,
+   "type": "Which is the best estimate for # ÷ #?",
+   "prompt": "Which is the best estimate for 2,684 ÷ 9?",
+   "answer": "300",
+   "given": "300",
+   "correct": true,
+   "hint": false,
+   "seconds": 32.4
+  },
+  {
+   "n": 5,
+   "type": "Is # ÷ # more or less than #?",
+   "prompt": "Is 5,778 ÷ 9 more or less than 600?",
+   "answer": "More than 600",
+   "given": "More than 600",
+   "correct": true,
+   "hint": false,
+   "seconds": 10.2
+  },
+  {
+   "n": 6,
+   "type": "# crayons go into # boxes equally. About how many go in each box?",
+   "prompt": "213 crayons go into 7 boxes equally. About how many go in each box?",
+   "answer": "about 30",
+   "given": "about 30",
+   "correct": true,
+   "hint": false,
+   "seconds": 32.7
+  },
+  {
+   "n": 7,
+   "type": "# crayons go into # boxes equally. About how many go in each box?",
+   "prompt": "183 crayons go into 6 boxes equally. About how many go in each box?",
+   "answer": "about 30",
+   "given": "about 30",
+   "correct": true,
+   "hint": false,
+   "seconds": 59
+  },
+  {
+   "n": 8,
+   "type": "Is # ÷ # more or less than #?",
+   "prompt": "Is 6,678 ÷ 9 more or less than 700?",
+   "answer": "More than 700",
+   "given": "More than 700",
+   "correct": true,
+   "hint": false,
+   "seconds": 7.3
+  },
+  {
+   "n": 9,
+   "type": "Which is the best estimate for # ÷ #?",
+   "prompt": "Which is the best estimate for 3,535 ÷ 5?",
+   "answer": "700",
+   "given": "700",
+   "correct": true,
+   "hint": false,
+   "seconds": 108.1
+  },
+  {
+   "n": 10,
+   "type": "# crayons go into # boxes equally. About how many go in each box?",
+   "prompt": "454 crayons go into 5 boxes equally. About how many go in each box?",
+   "answer": "about 90",
+   "given": "about 90",
+   "correct": true,
+   "hint": false,
+   "seconds": 33.3
+  }
+ ]
+}
