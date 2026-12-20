@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-20T22-22-27-086Z-3qrf",
+ "player": "p1",
+ "topic": "time-money",
+ "level": 3,
+ "levelTitle": "What Time Will It Be?",
+ "startedAt": "2026-12-20T22:18:33.733Z",
+ "endedAt": "2026-12-20T22:22:27.086Z",
+ "completed": true,
+ "correct": 8,
+ "total": 10,
+ "stars": 1,
+ "hints": 0,
+ "seconds": 217,
+ "questions": [
+  {
+   "n": 1,
+   "type": "A game starts at #:# PM. It lasts # minutes. When does it end?",
+   "prompt": "A game starts at 3:00 PM. It lasts 130 minutes. When does it end?",
+   "answer": "5:10 PM",
+   "given": "5:10 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 29.1
+  },
+  {
+   "n": 2,
+   "type": "Swim class starts at #:# PM and lasts # h. When does it end?",
+   "prompt": "Swim class starts at 12:20 PM and lasts 1 h. When does it end?",
+   "answer": "1:20 PM",
+   "given": "1:20 AM",
+   "correct": false,
+   "hint": false,
+   "seconds": 7.5
+  },
+  {
+   "n": 3,
+   "type": "A bus leaves at #:# AM. The ride takes # h # min. When does it arrive? Watch out for noon.",
+   "prompt": "A bus leaves at 10:05 AM. The ride takes 1 h 55 min. When does it arrive? Watch out for noon.",
+   "answer": "12:00 PM",
+   "given": "12:00 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 30.6
+  },
+  {
+   "n": 4,
+   "type": "A bus leaves at #:# AM. The ride takes # h # min. When does it arrive? Watch out for noon.",
+   "prompt": "A bus leaves at 10:35 AM. The ride takes 2 h 5 min. When does it arrive? Watch out for noon.",
+   "answer": "12:40 PM",
+   "given": "12:40 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.8
+  },
+  {
+   "n": 5,
+   "type": "A game starts at #:# PM. It lasts # minutes. When does it end?",
+   "prompt": "A game starts at 2:30 PM. It lasts 65 minutes. When does it end?",
+   "answer": "3:35 PM",
+   "given": "3:35 AM",
+   "correct": false,
+   "hint": false,
+   "seconds": 19.2
+  },
+  {
+   "n": 6,
+   "type": "Swim class starts at #:# AM and lasts # h # min. When does it end?",
+   "prompt": "Swim class starts at 10:10 AM and lasts 1 h 40 min. When does it end?",
+   "answer": "11:50 AM",
+   "given": "11:50 AM",
+   "correct": true,
+   "hint": false,
+   "seconds": 17.7
+  },
+  {
+   "n": 7,
+   "type": "Swim class starts at #:# PM and lasts # h # min. When does it end?",
+   "prompt": "Swim class starts at 1:20 PM and lasts 1 h 35 min. When does it end?",
+   "answer": "2:55 PM",
+   "given": "2:55 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 23.7
+  },
+  {
+   "n": 8,
+   "type": "A bus leaves at #:# AM. The ride takes # h # min. When does it arrive? Watch out for noon.",
+   "prompt": "A bus leaves at 10:55 AM. The ride takes 1 h 25 min. When does it arrive? Watch out for noon.",
+   "answer": "12:20 PM",
+   "given": "12:20 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.8
+  },
+  {
+   "n": 9,
+   "type": "A game starts at #:# PM. It lasts # minutes. When does it end?",
+   "prompt": "A game starts at 3:00 PM. It lasts 130 minutes. When does it end?",
+   "answer": "5:10 PM",
+   "given": "5:10 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 24.4
+  },
+  {
+   "n": 10,
+   "type": "Swim class starts at #:# AM and lasts # h # min. When does it end?",
+   "prompt": "Swim class starts at 11:05 AM and lasts 1 h 30 min. When does it end?",
+   "answer": "12:35 PM",
+   "given": "12:35 PM",
+   "correct": true,
+   "hint": false,
+   "seconds": 35
+  }
+ ]
+}
