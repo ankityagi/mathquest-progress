@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-23T00-23-19-664Z-m7gr",
+ "player": "p1",
+ "topic": "divide",
+ "level": 7,
+ "levelTitle": "Divide by Tens",
+ "startedAt": "2026-12-23T00:20:15.345Z",
+ "endedAt": "2026-12-23T00:23:19.664Z",
+ "completed": true,
+ "correct": 10,
+ "total": 10,
+ "stars": 3,
+ "hints": 0,
+ "seconds": 180,
+ "questions": [
+  {
+   "n": 1,
+   "type": "# ÷ # = ?",
+   "prompt": "4,000 ÷ 50 = ?",
+   "answer": "80",
+   "given": "80",
+   "correct": true,
+   "hint": false,
+   "seconds": 21.6
+  },
+  {
+   "n": 2,
+   "type": "# ÷ # = ?",
+   "prompt": "540 ÷ 90 = ?",
+   "answer": "6",
+   "given": "6",
+   "correct": true,
+   "hint": false,
+   "seconds": 13.6
+  },
+  {
+   "n": 3,
+   "type": "A farm packs # eggs into trays of #. How many trays?",
+   "prompt": "A farm packs 1,050 eggs into trays of 50. How many trays?",
+   "answer": "21 trays",
+   "given": "21",
+   "correct": true,
+   "hint": false,
+   "seconds": 34
+  },
+  {
+   "n": 4,
+   "type": "A farm packs # eggs into trays of #. How many trays?",
+   "prompt": "A farm packs 520 eggs into trays of 40. How many trays?",
+   "answer": "13 trays",
+   "given": "13",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.7
+  },
+  {
+   "n": 5,
+   "type": "# ÷ # = ?",
+   "prompt": "720 ÷ 90 = ?",
+   "answer": "8",
+   "given": "8",
+   "correct": true,
+   "hint": false,
+   "seconds": 18.5
+  },
+  {
+   "n": 6,
+   "type": "# ÷ # = ?",
+   "prompt": "2,800 ÷ 70 = ?",
+   "answer": "40",
+   "given": "40",
+   "correct": true,
+   "hint": false,
+   "seconds": 12.2
+  },
+  {
+   "n": 7,
+   "type": "A farm packs # eggs into trays of #. How many trays?",
+   "prompt": "A farm packs 340 eggs into trays of 20. How many trays?",
+   "answer": "17 trays",
+   "given": "17",
+   "correct": true,
+   "hint": false,
+   "seconds": 33.1
+  },
+  {
+   "n": 8,
+   "type": "# ÷ # = ?",
+   "prompt": "7,200 ÷ 90 = ?",
+   "answer": "80",
+   "given": "80",
+   "correct": true,
+   "hint": false,
+   "seconds": 14.1
+  },
+  {
+   "n": 9,
+   "type": "# ÷ # = ?",
+   "prompt": "80 ÷ 20 = ?",
+   "answer": "4",
+   "given": "4",
+   "correct": true,
+   "hint": false,
+   "seconds": 4.7
+  },
+  {
+   "n": 10,
+   "type": "A farm packs # eggs into trays of #. How many trays?",
+   "prompt": "A farm packs 720 eggs into trays of 40. How many trays?",
+   "answer": "18 trays",
+   "given": "18",
+   "correct": true,
+   "hint": false,
+   "seconds": 13.9
+  }
+ ]
+}
