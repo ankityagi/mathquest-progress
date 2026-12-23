@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-23T00-09-14-213Z-0z38",
+ "player": "p1",
+ "topic": "multiply",
+ "level": 7,
+ "levelTitle": "Partial Products",
+ "startedAt": "2026-12-23T00:01:38.499Z",
+ "endedAt": "2026-12-23T00:09:14.213Z",
+ "completed": true,
+ "correct": 10,
+ "total": 10,
+ "stars": 3,
+ "hints": 0,
+ "seconds": 446,
+ "questions": [
+  {
+   "n": 1,
+   "type": "To work out # × # in columns, which two lines do you add?",
+   "prompt": "To work out 25 × 51 in columns, which two lines do you add?",
+   "answer": "25 and 1,250",
+   "given": "25 and 1,250",
+   "correct": true,
+   "hint": false,
+   "seconds": 182.7
+  },
+  {
+   "n": 2,
+   "type": "Here is # × # worked in columns. What is the answer?# ×# × # × # ?",
+   "prompt": "Here is 58 × 77 worked in columns. What is the answer?58 ×77 58 × 7406 58 × 704,060 ?",
+   "answer": "4,466",
+   "given": "4466",
+   "correct": true,
+   "hint": false,
+   "seconds": 37.2
+  },
+  {
+   "n": 3,
+   "type": "Here is # × # worked in columns. What goes in the ?# ×# × #? # × # ",
+   "prompt": "Here is 56 × 44 worked in columns. What goes in the ?56 ×44 56 × 4? 56 × 402,240 2,464",
+   "answer": "224",
+   "given": "224",
+   "correct": true,
+   "hint": false,
+   "seconds": 26.2
+  },
+  {
+   "n": 4,
+   "type": "Here is # × # worked in columns. What goes in the ?# ×# × # × #? #",
+   "prompt": "Here is 32 × 52 worked in columns. What goes in the ?32 ×52 32 × 264 32 × 50? 1,664",
+   "answer": "1,600",
+   "given": "1600",
+   "correct": true,
+   "hint": false,
+   "seconds": 19
+  },
+  {
+   "n": 5,
+   "type": "Here is # × # worked in columns. What is the answer?# ×# × # × # ?",
+   "prompt": "Here is 55 × 71 worked in columns. What is the answer?55 ×71 55 × 155 55 × 703,850 ?",
+   "answer": "3,905",
+   "given": "3905",
+   "correct": true,
+   "hint": false,
+   "seconds": 19.8
+  },
+  {
+   "n": 6,
+   "type": "To work out # × # in columns, which two lines do you add?",
+   "prompt": "To work out 46 × 76 in columns, which two lines do you add?",
+   "answer": "276 and 3,220",
+   "given": "276 and 3,220",
+   "correct": true,
+   "hint": false,
+   "seconds": 57.5
+  },
+  {
+   "n": 7,
+   "type": "Here is # × # worked in columns. What goes in the ?# ×# × # × #? #",
+   "prompt": "Here is 44 × 42 worked in columns. What goes in the ?44 ×42 44 × 288 44 × 40? 1,848",
+   "answer": "1,760",
+   "given": "1760",
+   "correct": true,
+   "hint": false,
+   "seconds": 24.7
+  },
+  {
+   "n": 8,
+   "type": "Here is # × # worked in columns. What goes in the ?# ×# × #? # × # ",
+   "prompt": "Here is 68 × 29 worked in columns. What goes in the ?68 ×29 68 × 9? 68 × 201,360 1,972",
+   "answer": "612",
+   "given": "612",
+   "correct": true,
+   "hint": false,
+   "seconds": 17.4
+  },
+  {
+   "n": 9,
+   "type": "To work out # × # in columns, which two lines do you add?",
+   "prompt": "To work out 51 × 32 in columns, which two lines do you add?",
+   "answer": "102 and 1,530",
+   "given": "102 and 1,530",
+   "correct": true,
+   "hint": false,
+   "seconds": 43.7
+  },
+  {
+   "n": 10,
+   "type": "Here is # × # worked in columns. What goes in the ?# ×# × # × #? #",
+   "prompt": "Here is 35 × 33 worked in columns. What goes in the ?35 ×33 35 × 3105 35 × 30? 1,155",
+   "answer": "1,050",
+   "given": "1050",
+   "correct": true,
+   "hint": false,
+   "seconds": 17.4
+  }
+ ]
+}
