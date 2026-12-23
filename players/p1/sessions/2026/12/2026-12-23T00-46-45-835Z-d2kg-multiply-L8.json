@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "id": "2026-12-23T00-46-45-835Z-d2kg",
+ "player": "p1",
+ "topic": "multiply",
+ "level": 8,
+ "levelTitle": "Word Problems",
+ "startedAt": "2026-12-23T00:34:21.537Z",
+ "endedAt": "2026-12-23T00:46:45.835Z",
+ "completed": true,
+ "correct": 10,
+ "total": 10,
+ "stars": 3,
+ "hints": 0,
+ "seconds": 740,
+ "questions": [
+  {
+   "n": 1,
+   "type": "Viraj wants # points. He has # cards worth # points each. How many more points does he nee",
+   "prompt": "Viraj wants 1,000 points. He has 21 cards worth 14 points each. How many more points does he need?",
+   "answer": "706 points",
+   "given": "706",
+   "correct": true,
+   "hint": false,
+   "seconds": 116.9
+  },
+  {
+   "n": 2,
+   "type": "A cinema has # screens. Each screen room has # rows of # seats. How many seats in all?",
+   "prompt": "A cinema has 5 screens. Each screen room has 12 rows of 16 seats. How many seats in all?",
+   "answer": "960 seats",
+   "given": "960",
+   "correct": true,
+   "hint": false,
+   "seconds": 87.1
+  },
+  {
+   "n": 3,
+   "type": "Viraj's school has # students. A big school nearby has # times as many. How many students ",
+   "prompt": "Viraj's school has 472 students. A big school nearby has 6 times as many. How many students does the big school have?",
+   "answer": "2,832 students",
+   "given": "2832",
+   "correct": true,
+   "hint": false,
+   "seconds": 90.4
+  },
+  {
+   "n": 4,
+   "type": "A class trip buys # adult tickets at # and # kid tickets at #. What is the total cost?",
+   "prompt": "A class trip buys 28 adult tickets at $16 and 34 kid tickets at $6. What is the total cost?",
+   "answer": "$652",
+   "given": "652",
+   "correct": true,
+   "hint": false,
+   "seconds": 105.7
+  },
+  {
+   "n": 5,
+   "type": "A cinema has # screens. Each screen room has # rows of # seats. How many seats in all?",
+   "prompt": "A cinema has 4 screens. Each screen room has 16 rows of 25 seats. How many seats in all?",
+   "answer": "1,600 seats",
+   "given": "1600",
+   "correct": true,
+   "hint": false,
+   "seconds": 125.3
+  },
+  {
+   "n": 6,
+   "type": "A class trip buys # adult tickets at # and # kid tickets at #. What is the total cost?",
+   "prompt": "A class trip buys 21 adult tickets at $15 and 28 kid tickets at $6. What is the total cost?",
+   "answer": "$483",
+   "given": "483",
+   "correct": true,
+   "hint": false,
+   "seconds": 71
+  },
+  {
+   "n": 7,
+   "type": "Viraj wants # points. He has # cards worth # points each. How many more points does he nee",
+   "prompt": "Viraj wants 1,000 points. He has 19 cards worth 22 points each. How many more points does he need?",
+   "answer": "582 points",
+   "given": "582",
+   "correct": true,
+   "hint": false,
+   "seconds": 25.8
+  },
+  {
+   "n": 8,
+   "type": "Viraj's school has # students. A big school nearby has # times as many. How many students ",
+   "prompt": "Viraj's school has 276 students. A big school nearby has 7 times as many. How many students does the big school have?",
+   "answer": "1,932 students",
+   "given": "1932",
+   "correct": true,
+   "hint": false,
+   "seconds": 45.5
+  },
+  {
+   "n": 9,
+   "type": "A cinema has # screens. Each screen room has # rows of # seats. How many seats in all?",
+   "prompt": "A cinema has 6 screens. Each screen room has 12 rows of 27 seats. How many seats in all?",
+   "answer": "1,944 seats",
+   "given": "1944",
+   "correct": true,
+   "hint": false,
+   "seconds": 22.5
+  },
+  {
+   "n": 10,
+   "type": "A class trip buys # adult tickets at # and # kid tickets at #. What is the total cost?",
+   "prompt": "A class trip buys 18 adult tickets at $17 and 16 kid tickets at $9. What is the total cost?",
+   "answer": "$450",
+   "given": "450",
+   "correct": true,
+   "hint": false,
+   "seconds": 49.6
+  }
+ ]
+}
